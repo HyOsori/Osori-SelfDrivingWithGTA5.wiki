@@ -1,4 +1,6 @@
-# [Forked Repository](https://github.com/sikurity/Osori-SelfDrivingWithGTA5/)
+# Forked Repository
+
+* [Sikurity](https://github.com/sikurity/Osori-SelfDrivingWithGTA5/)
 
 ## [Python3 For Playing GTA5 강좌](https://pythonprogramming.net/game-frames-open-cv-python-plays-gta-v/)에 대한 학습 내용 요약 페이지입니다.
 
