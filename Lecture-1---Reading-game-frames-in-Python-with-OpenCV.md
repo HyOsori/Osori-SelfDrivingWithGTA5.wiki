@@ -37,5 +37,5 @@ def screen_record():
 ```
 
 ## 팀장(Sentdex)님이 진단한 현재 문제점
-현재 GTA5라는 프로그램은 GPU를 통해 렌더링되지만 위의 방식으로 화면에서 Frame을 읽어드리는 것은 
-CPU로 이뤄지기 때문에 끊겨보임(10fps ~ 13fps), 그러나 Image Processing을 하는데에는 무리 없음
+현재 GTA5라는 프로그램은 GPU를 통해 렌더링되지만 위의 방식으로 화면에서 Frame을 읽어드리는 것은<br>
+CPU로 이뤄지기 때문에 끊겨보임(10fps ~ 13fps), 그러나 Image Processing을 하는데에는 무리 없음<br>
