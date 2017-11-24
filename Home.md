@@ -18,6 +18,12 @@
 
 ### [7강](https://pythonprogramming.net/self-driving-car-python-plays-gta-v/): 자율 주행 소개
 
+<hr>
+
+### 다음 강의들의 수강을 위해 [모두를 위한 머신러닝/딥러닝](https://hunkim.github.io/ml/) 강의 수강 필요
+
+<hr>
+
 ### [8강](https://pythonprogramming.net/next-steps-python-plays-gta-v/): Deep Learning을 이용한 자율주행
 
 ### [9강](https://pythonprogramming.net/self-driving-car-neural-network-training-data-python-plays-gta-v/): 인공신경망 학습을 위한 데이터 만들기
