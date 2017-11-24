@@ -179,3 +179,7 @@ def main():
             cv2.destroyAllWindows()
             break
 ```
+
+# 결과물
+
+![lane-finder-example](https://github.com/HyOsori/Osori-SelfDrivingWithGTA5/blob/master/resources/imgs/lane-finder-example.png?raw=true)
